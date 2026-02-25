@@ -5,6 +5,9 @@ public class Main {
         Animal.hacerSonido();
         System.out.println("-------------------------");
 
-       
+         Hereda Hereda = new Hereda("tobi", 6, "pittbull");
+        Hereda.hacerSonido();
+
+
     }
 }
